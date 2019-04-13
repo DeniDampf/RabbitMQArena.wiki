@@ -1,0 +1,1 @@
+[Confirmations](https://www.rabbitmq.com/confirms.html)
