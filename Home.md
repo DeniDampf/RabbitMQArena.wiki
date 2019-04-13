@@ -7,5 +7,6 @@ docker logs some-rabbit3
 Hostname localhost
 
 Browser: http://localhost:8080/#/
+
 user: guest
 pw: guest
