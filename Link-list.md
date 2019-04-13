@@ -1,1 +1,1 @@
-[Confirmations](https://www.rabbitmq.com/confirms.html)
+[Consumer Acknowledgements and Publisher Confirms](https://www.rabbitmq.com/confirms.html)
