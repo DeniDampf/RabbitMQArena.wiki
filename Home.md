@@ -12,4 +12,4 @@ docker run -d --hostname localhost --name seven-rabbit -p 5672:5672 -p 8080:1567
 Browser: http://localhost:8080/#/
 
 user: guest
-pw: guest
+pw: $$$
