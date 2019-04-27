@@ -8,6 +8,8 @@ docker ps -a
 
 docker stop contaiunerid
 
+docker container rm name
+
 docker rm containerid    remove
 
 docker inspect <containerid>
