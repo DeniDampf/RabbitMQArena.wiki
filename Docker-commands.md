@@ -6,10 +6,14 @@ docker container run -it alpine
 
 
 
-docker ps    dockers running
+docker ps    dockers running 
+
 docker ps -a
+
 the same as 
+
 docker container ls -a
+
 
 docker start some-rabbit7
 
