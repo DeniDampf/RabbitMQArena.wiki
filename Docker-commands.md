@@ -7,12 +7,15 @@ docker container run -it alpine
 
 
 docker ps    dockers running
+docker ps -a
+the same as 
+docker container ls -a
 
 docker start some-rabbit7
 
 docker logs some-rabbit7
 
-docker ps -a
+
 
 docker stop contaiunerid
 
