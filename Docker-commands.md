@@ -1,7 +1,8 @@
-* image
+* **image**
   * docker image ls
 
-
+**Interactive Terminal:**
+docker container run -it alpine
 
 
 
