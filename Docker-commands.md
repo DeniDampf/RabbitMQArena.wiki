@@ -1,3 +1,10 @@
+* image
+  * docker image ls
+
+
+
+
+
 docker ps    dockers running
 
 docker start some-rabbit7
@@ -13,3 +20,4 @@ docker container rm name
 docker rm containerid    remove
 
 docker inspect <containerid>
+
