@@ -31,5 +31,5 @@ docker rm containerid    remove
 
 docker inspect <containerid>
 
-docker container diff <container>      --> show changes made
+
 
