@@ -15,6 +15,8 @@ the same as
 docker container ls -a
 
 
+
+
 docker start some-rabbit7
 
 docker logs some-rabbit7
@@ -28,4 +30,6 @@ docker container rm name
 docker rm containerid    remove
 
 docker inspect <containerid>
+
+docker container diff <container>      --> show changes made
 
