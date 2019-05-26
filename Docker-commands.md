@@ -14,6 +14,10 @@ the same as
 
 docker container ls -a
 
+docker container run --interactive --tty --rm ubuntu bash
+
+
+
 
 
 
