@@ -8,5 +8,5 @@ a db can be setup
 
 `		protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
 		{
-			optionsBuilder.UseSqlServer(@"Server=servername;Database=SEVEN;Trusted_Connection=False;User Id=sa;password=bFakepassw0rd");
+			optionsBuilder.UseSqlServer(@"Server=servername;Database=SEVEN;Trusted_Connection=False;User Id=sa;password=Fakepassw0rd");
 		}`
