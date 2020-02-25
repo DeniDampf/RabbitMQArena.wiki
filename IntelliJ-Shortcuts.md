@@ -1,3 +1,3 @@
 Shift Control a  --> Find action
 
-Control e    --> Show recent files
+Control e    --> Show recent files or switch to windows
